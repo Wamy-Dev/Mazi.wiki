@@ -5,3 +5,7 @@ This happens because the bot can only access Plex Servers through URL's that are
 ## I don't want just anyone to join my session. What do I do?
 
 The best solution is to make a private channel with everyone that you are okay with joining the session. You could also host it using Plex, and get everyones emails that you want to add. Other than that, Mazi was made to be open to anybody to join, to remove the restriction of needing to hand out your email to everyone you want to join, so other than those 2 options, there is not really anything you can do.
+
+## Do I have to link both my Discord and Plex to join a session?
+
+Yes. It is required. Please read the [Mazi Privacy Policy](https://github.com/Wamy-Dev/Mazi/wiki/Privacy-Policy) for more information.
