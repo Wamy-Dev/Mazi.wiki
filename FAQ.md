@@ -1,0 +1,3 @@
+## The bot says "You server is inaccessible!" but I can access it just fine. Why?
+
+This happens because the bot can only access Plex Servers through URL's that are public. Server URL's should be a wan ip, or a custom domain set up to make your Plex server accessible. If you don't have a custom domain or don't want to set one up you may use your wan ip. This will look something like: `http://102.177.167.171:32400`. If you have a custom domain set up, it will look something like: `https://plex.yourdomain.com`. You cannot use local ips such as `http://192.168.0.25:32400` or else the bot will not be able to access it. For more information go [here](https://support.plex.tv/articles/200289506-remote-access/).
