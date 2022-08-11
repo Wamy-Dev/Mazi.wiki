@@ -9,3 +9,7 @@ The best solution is to make a private channel with everyone that you are okay w
 ## Do I have to link both my Discord and Plex to join a session?
 
 Yes. It is required. Please read the [Mazi Privacy Policy](https://github.com/Wamy-Dev/Mazi/wiki/Privacy-Policy) for more information.
+
+## The bot isn't responding to my commands!
+
+There are a few possibilities for this. First, please check the [Mazi Bot status page](https://bot.mazi.pw) to see if the bot is up or not. If that doesn't work, please check [my project uptime page](https://status.homeonacloud.com) to see if my servers are down. If they are, then please make sure your Discord account has a profile picture attached to it (other than the default discord icon). This actually is required as the embeds need it to send a message. If all of those things don't solve the problem, please make an issue, or contact me.
