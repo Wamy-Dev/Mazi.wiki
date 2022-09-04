@@ -14,6 +14,10 @@ The best solution is to make a private channel with everyone that you are okay w
 
 Yes. It is required. Please read the [Mazi Privacy Policy](https://github.com/Wamy-Dev/Mazi/wiki/Privacy-Policy) for more information.
 
+## Do I have to have a Mazi account to use Mazi?
+
+Yes. It is also required. This allows for a Plex or Discord to be linked a lot easier instead of one being tied to another. Allows you to link and unlink a lot simpler than if there was no account. Also, it made developing a whole lot easier due to how the bot looks up users and gets information from the database.
+
 ## The bot isn't responding to my commands!
 
 There are a few possibilities for this. First, please check the [Mazi Bot status page](https://bot.mazi.pw) to see if the bot is up or not. If that doesn't work, please check [my project uptime page](https://status.homeonacloud.com) to see if my servers are down. If they are, then please make sure your Discord account has a profile picture attached to it (other than the default discord icon). This actually is required as the embeds need it to send a message. If all of those things don't solve the problem, please make an issue, or contact me.
